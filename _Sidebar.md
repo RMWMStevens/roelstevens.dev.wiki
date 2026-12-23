@@ -1,0 +1,10 @@
+* [Home](Home)
+* decisions
+  * [APIs](decisions-20261222-apis)
+  * [Claude and review](decisions-20261222-claude-and-review)
+  * [Delivery and CI](decisions-20261222-delivery-and-ci)
+  * [Hosting](decisions-20261222-hosting)
+  * [The look and the logo](decisions-20261222-look)
+  * [The site](decisions-20261222-site)
+  * [Wiki from the docs](decisions-20261223-wiki-from-docs)
+  * [Decision records](decisions-README)
