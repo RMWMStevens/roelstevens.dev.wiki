@@ -34,3 +34,4 @@ When a later record replaces one, the old record gets a line `**Replaced by** {l
 | [20261222-claude-and-review.md](decisions-20261222-claude-and-review) | The first review of the site and Claude's rules in this repo |
 | [20261223-nerd-version.md](decisions-20261223-nerd-version) | The hidden nerd version of the home page |
 | [20261223-wiki-from-docs.md](decisions-20261223-wiki-from-docs) | The wiki generated from the docs, on each push to main that changes them |
+| [20261223-app-logos.md](decisions-20261223-app-logos) | The project logos on the home page |
