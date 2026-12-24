@@ -6,5 +6,6 @@
   * [Hosting](decisions-20261222-hosting)
   * [The look and the logo](decisions-20261222-look)
   * [The site](decisions-20261222-site)
+  * [The nerd version](decisions-20261223-nerd-version)
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
   * [Decision records](decisions-README)
