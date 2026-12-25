@@ -9,5 +9,6 @@
   * [The project logos on the home page](decisions-20261223-app-logos)
   * [The nerd version](decisions-20261223-nerd-version)
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
+  * [AI page and principles](decisions-20261225-ai-and-principles)
   * [App pages](decisions-20261225-app-pages)
   * [Decision records](decisions-README)
