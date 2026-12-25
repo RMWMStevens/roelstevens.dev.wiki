@@ -11,4 +11,5 @@
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
   * [AI page and principles](decisions-20261225-ai-and-principles)
   * [App pages](decisions-20261225-app-pages)
+  * [The top bar](decisions-20261225-top-nav-bar)
   * [Decision records](decisions-README)
