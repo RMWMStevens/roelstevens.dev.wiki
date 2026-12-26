@@ -120,7 +120,7 @@ Source: the new look of the site and its new logo; only Roel's decisions are her
 
 **Why:** Roel gave no reason. **Undo:** easy, styling only.
 
-The button is gone until Dutch is ready: [record 10 of the app pages page](decisions-20261225-app-pages#10-is-there-a-language-button-before-the-dutch-page) (2026-12-25).
+The button is back with the Dutch version, last in the row as decided here: [record 2 of the Dutch version page](decisions-20261226-dutch-version#2-how-does-the-language-button-look) (2026-12-26).
 
 ## 12. Which picture is on the language button?
 
@@ -132,7 +132,7 @@ The button is gone until Dutch is ready: [record 10 of the app pages page](decis
 
 **Why:** Roel's wish. **Undo:** easy, one drawing.
 
-The button is gone until Dutch is ready: [record 10 of the app pages page](decisions-20261225-app-pages#10-is-there-a-language-button-before-the-dutch-page) (2026-12-25).
+**Replaced by** [record 2 of the Dutch version page](decisions-20261226-dutch-version#2-how-does-the-language-button-look) (2026-12-26): the button carries the flag of the language it opens.
 
 ## 13. How blue is the background?
 

@@ -111,6 +111,8 @@ No other options were weighed: Roel's wish.
 
 **Replaces** [record 15 of the site page](decisions-20261222-site#15-does-the-site-get-a-dutch-page-now).
 
+**Replaced by** [record 1 of the Dutch version page](decisions-20261226-dutch-version#1-does-the-site-get-a-dutch-version-now) (2026-12-26): the Dutch version is built.
+
 ## 11. Which text has NetWorth's card?
 
 **Decision:** a new one that says what the app does (chosen by Roel, 2026-12-25; also the advice).

@@ -13,5 +13,6 @@
   * [App pages](decisions-20261225-app-pages)
   * [The top bar](decisions-20261225-top-nav-bar)
   * [Decision record pages](decisions-20261226-decision-records)
+  * [The Dutch version of the site](decisions-20261226-dutch-version)
   * [The README style](decisions-20261226-readme-style)
   * [Decision records](decisions-README)
