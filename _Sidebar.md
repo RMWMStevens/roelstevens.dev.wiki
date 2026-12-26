@@ -14,5 +14,6 @@
   * [The top bar](decisions-20261225-top-nav-bar)
   * [Decision record pages](decisions-20261226-decision-records)
   * [The Dutch version of the site](decisions-20261226-dutch-version)
+  * [MusiKeys page](decisions-20261226-musikeys-page)
   * [The README style](decisions-20261226-readme-style)
   * [Decision records](decisions-README)
