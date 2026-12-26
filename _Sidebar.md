@@ -12,4 +12,5 @@
   * [AI page and principles](decisions-20261225-ai-and-principles)
   * [App pages](decisions-20261225-app-pages)
   * [The top bar](decisions-20261225-top-nav-bar)
+  * [The README style](decisions-20261226-readme-style)
   * [Decision records](decisions-README)

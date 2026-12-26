@@ -38,3 +38,4 @@ When a later record replaces one, the old record gets a line `**Replaced by** {l
 | [20261225-app-pages.md](decisions-20261225-app-pages) | A page per app: where the cards go, addresses, pictures, texts, the popups |
 | [20261225-ai-and-principles.md](decisions-20261225-ai-and-principles) | The pages about how he builds with AI and about his principles |
 | [20261225-top-nav-bar.md](decisions-20261225-top-nav-bar) | The bar at the top of every page, the header around it and the look of the nerd version's hint |
+| [20261226-readme-style.md](decisions-20261226-readme-style) | The style of the READMEs: his own words, every fact kept |
